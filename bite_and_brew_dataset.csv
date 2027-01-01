@@ -1,0 +1,101 @@
+question,intent,answer
+What time do you open?,opening_hours,Bite & Brew opens at 10:00 AM every day.
+When do you close?,opening_hours,Bite & Brew closes at 10:00 PM every day.
+Are you open in the morning?,opening_hours,Yes. Bite & Brew opens at 10:00 AM.
+Can I visit at 9 AM?,opening_hours,No. Bite & Brew opens at 10:00 AM.
+Do you operate at night?,opening_hours,Yes. Bite & Brew operates until 10:00 PM.
+Are you open on weekends?,opening_hours,"Yes. Bite & Brew is open every day, including weekends."
+What are your business hours?,opening_hours,Our operating hours are 10:00 AM to 10:00 PM daily.
+Is the café open on Sunday?,opening_hours,Yes. Bite & Brew is open on Sundays from 10:00 AM to 10:00 PM.
+What time does the restaurant start serving customers?,opening_hours,Bite & Brew starts serving customers at 10:00 AM.
+Do you close before midnight?,opening_hours,Yes. Bite & Brew closes at 10:00 PM.
+Where is Bite & Brew located?,location,"Bite & Brew is a simulated restaurant located in Bangi, Selangor."
+How can I find your restaurant?,location,"You can find Bite & Brew in Bangi, Selangor. The exact street address has not been specified in this project."
+Which area are you in?,location,We are located in the Bangi area of Selangor.
+Are you in Selangor?,location,"Yes. Bite & Brew is located in Bangi, Selangor."
+Is the restaurant in Bangi?,location,"Yes. Bite & Brew is located in Bangi, Selangor."
+Can you give me your full address?,location,"The project knowledge base currently specifies Bangi, Selangor only; a full street address is not available."
+Where can I visit Bite & Brew?,location,"You can visit our simulated café in Bangi, Selangor."
+Is Bite & Brew near Kuala Lumpur?,location,"Bite & Brew is in Bangi, Selangor, south of Kuala Lumpur."
+What town is the café in?,location,"The café is in Bangi, Selangor."
+Tell me the restaurant location.,location,"Bite & Brew is located in Bangi, Selangor. The exact street address is not specified."
+What food do you serve?,menu,"Bite & Brew serves a mixed menu of Malaysian and Western dishes, including nasi lemak, fried rice, pasta, burgers and sandwiches."
+Do you have nasi lemak?,menu,Yes. Nasi lemak is available on the Bite & Brew menu.
+What Western dishes are available?,menu,"Our Western options include chicken chop, spaghetti carbonara, burgers and sandwiches."
+Do you sell pasta?,menu,Yes. Bite & Brew serves spaghetti carbonara and other pasta options.
+Can I get a burger there?,menu,Yes. Burgers are included in our simulated menu.
+What drinks do you offer?,menu,"Our drinks include iced tea, hot coffee, iced coffee, orange juice and mineral water."
+Do you serve rice dishes?,menu,Yes. Rice dishes include nasi lemak and chicken fried rice.
+Is there any sandwich on the menu?,menu,Yes. Bite & Brew offers chicken sandwiches.
+Do you have local Malaysian food?,menu,Yes. Our Malaysian options include nasi lemak and chicken fried rice.
+Can you show me the menu categories?,menu,"The menu includes Malaysian dishes, Western dishes, sandwiches and beverages."
+How much is nasi lemak?,food_prices,The simulated price of nasi lemak is RM 8.90.
+What is the price of chicken fried rice?,food_prices,Chicken fried rice costs RM 12.90 in our simulated menu.
+How much does a chicken chop cost?,food_prices,The simulated price of chicken chop is RM 18.90.
+What is the price of spaghetti carbonara?,food_prices,Spaghetti carbonara costs RM 16.90 in our simulated menu.
+How much is a burger?,food_prices,A burger costs RM 15.90 in our simulated menu.
+How much is a chicken sandwich?,food_prices,A chicken sandwich costs RM 10.90 in our simulated menu.
+What is the cheapest main dish?,food_prices,Nasi lemak is the lowest-priced main dish in our simulated menu at RM 8.90.
+How much is iced coffee?,food_prices,The simulated price of iced coffee is RM 7.90.
+What does orange juice cost?,food_prices,Orange juice costs RM 6.90 in our simulated menu.
+Can you tell me the food prices?,food_prices,Prices in our simulated menu range from RM 8.90 for nasi lemak to RM 18.90 for chicken chop. Please ask about a specific item for its price.
+What is your best-selling dish?,recommendations,"For this simulated project, chicken chop is presented as Bite & Brew's signature recommendation."
+What do you recommend for lunch?,recommendations,We recommend chicken fried rice or chicken chop for lunch.
+Which dish should I try first?,recommendations,You may want to try our signature chicken chop.
+What is a popular Western meal?,recommendations,Chicken chop is our recommended Western meal.
+Can you suggest a Malaysian dish?,recommendations,We recommend nasi lemak if you would like to try a Malaysian dish.
+What would you recommend for someone who likes pasta?,recommendations,We recommend spaghetti carbonara.
+I want something filling. What should I order?,recommendations,Chicken chop or chicken fried rice would be suitable filling meal options.
+What is your signature food?,recommendations,Our simulated signature dish is chicken chop.
+Can you recommend a drink?,recommendations,You can try our iced coffee or freshly served orange juice.
+What should I eat if I am visiting for the first time?,recommendations,"For a first visit, we recommend trying the signature chicken chop."
+Do you have vegetarian food?,vegetarian_options,Yes. Bite & Brew offers vegetable fried rice and a garden salad as vegetarian options.
+Can I get a meat-free meal?,vegetarian_options,Yes. You can choose vegetable fried rice or garden salad.
+Is there a vegetarian menu?,vegetarian_options,"We do not have a separate vegetarian menu, but vegetable fried rice and garden salad are listed as vegetarian options."
+Do you serve salads?,vegetarian_options,Yes. Garden salad is available as a vegetarian option.
+Can vegetarians eat at your restaurant?,vegetarian_options,Yes. Vegetarian customers can choose vegetable fried rice or garden salad.
+Do you have food without chicken?,vegetarian_options,Yes. Vegetable fried rice and garden salad are meat-free options in our simulated menu.
+What vegetarian dishes can I order?,vegetarian_options,You can order vegetable fried rice or garden salad.
+Are there any meat-free choices?,vegetarian_options,Yes. Garden salad and vegetable fried rice are meat-free choices.
+Can I order vegetarian fried rice?,vegetarian_options,Yes. Vegetable fried rice is available in our simulated menu.
+Do you offer plant-based options?,vegetarian_options,Our listed meat-free options are vegetable fried rice and garden salad. Please check ingredients if you have specific dietary requirements.
+Is your food halal?,halal_information,"For this simulated project, the menu is designed with halal-friendly ingredients, but no official halal certification is claimed."
+Are you halal certified?,halal_information,The simulated restaurant does not claim to hold official halal certification.
+Can Muslim customers dine here?,halal_information,"The simulated menu is designed with halal-friendly ingredients, but customers should verify ingredient and certification details with the restaurant management."
+Do you serve pork?,halal_information,Pork is not included in the simulated Bite & Brew menu.
+Do you use alcohol in your food?,halal_information,Alcohol is not listed as an ingredient in the simulated menu.
+Is the chicken halal?,halal_information,"The simulated menu assumes halal-sourced chicken, but this is not an official certification claim."
+Do you have a halal certificate?,halal_information,No halal certificate is provided or claimed in this project simulation.
+Are there non-halal dishes on the menu?,halal_information,"No non-halal dishes are included in the simulated menu; however, official certification is not claimed."
+Can I check the ingredients before ordering?,halal_information,Yes. Customers should ask the restaurant team to confirm ingredients and any dietary concerns before ordering.
+Is Bite & Brew suitable for halal-conscious diners?,halal_information,"The simulated menu is designed with halal-friendly ingredients, but please note that official halal certification is not claimed."
+Can I reserve a table?,reservations,Yes. Table reservations are accepted in this simulated restaurant. Please contact the restaurant team to request a booking.
+How do I book a table?,reservations,You can request a table reservation by contacting the Bite & Brew team.
+Do you accept bookings?,reservations,Yes. Bite & Brew accepts table reservation requests.
+Can I book for four people?,reservations,Yes. You may request a table for four by contacting the restaurant team. Availability must be confirmed by the team.
+Do I need to make a reservation?,reservations,"Reservations are recommended for groups, but walk-in availability is not guaranteed."
+Can I reserve a table for tonight?,reservations,You may send a reservation request to the restaurant team. The booking is only confirmed after the team responds.
+Do you accept walk-in customers?,reservations,"Walk-in customers may visit, but seating availability is not guaranteed."
+Can I change my reservation?,reservations,Please contact the restaurant team directly to request a change to your reservation.
+How can I cancel my booking?,reservations,Please contact the restaurant team directly if you need to cancel a reservation.
+Is my table booking confirmed automatically?,reservations,No. A reservation request is not confirmed until the restaurant team provides confirmation.
+Do you accept cash?,payment_methods,Yes. Cash is accepted at Bite & Brew.
+Can I pay by credit card?,payment_methods,Yes. Credit and debit cards are accepted in this simulated restaurant.
+Do you accept debit cards?,payment_methods,Yes. Debit cards are accepted.
+Can I use an e-wallet?,payment_methods,Yes. Selected e-wallet payments are accepted in this simulated restaurant.
+What payment methods are available?,payment_methods,"Accepted methods are cash, credit cards, debit cards and selected e-wallets."
+Can I pay using QR code?,payment_methods,Yes. QR payment through selected e-wallets is accepted in this simulation.
+Do you accept online bank transfers?,payment_methods,Online bank transfer is not listed as an accepted in-store payment method in the current knowledge base.
+Is cashless payment available?,payment_methods,"Yes. You can use credit cards, debit cards or selected e-wallets."
+Can I pay with Touch 'n Go eWallet?,payment_methods,Selected e-wallets are accepted in this simulation. Please confirm the specific provider with the restaurant team.
+Do you accept Visa cards?,payment_methods,Credit and debit cards are accepted in this simulated restaurant; specific card brands should be confirmed with the team.
+How can I contact Bite & Brew?,contact_information,You can email the simulated restaurant at hello@biteandbrew.example.
+What is your email address?,contact_information,Our project contact email is hello@biteandbrew.example.
+Can I email the restaurant?,contact_information,Yes. You can send an enquiry to hello@biteandbrew.example.
+Do you have a phone number?,contact_information,A phone number has not been provided in the current project knowledge base.
+Where can I send my questions?,contact_information,Please send your questions to hello@biteandbrew.example.
+How do I ask about my reservation?,contact_information,"For reservation enquiries, email hello@biteandbrew.example."
+Can I contact you about the menu?,contact_information,Yes. You can email menu enquiries to hello@biteandbrew.example.
+Who should I contact for more information?,contact_information,Please contact the Bite & Brew team through hello@biteandbrew.example.
+Is there a way to reach customer service?,contact_information,You can reach the simulated customer service team at hello@biteandbrew.example.
+Can you share your contact details?,contact_information,Bite & Brew's project contact email is hello@biteandbrew.example. A phone number is not available in the knowledge base.
