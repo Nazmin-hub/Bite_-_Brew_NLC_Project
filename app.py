@@ -2,10 +2,12 @@ import os
 import re
 from typing import Any, Dict, List, Optional
 
+
 import pandas as pd
 import streamlit as st
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
+
 
 APP_TITLE = "Bite & Brew — NLP Retrieval Chatbot"
 DEFAULT_CSV_PATH = "bite_and_brew_dataset.csv"
