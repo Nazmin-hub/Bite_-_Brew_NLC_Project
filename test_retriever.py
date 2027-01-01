@@ -3,11 +3,9 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 import re
 
-
 def preprocess_text(text: str) -> str:
     cleaned = re.sub(r"[^a-z0-9\s.]", " ", text.lower().strip())
     return re.sub(r"\s+", " ", cleaned).strip()
-
 
 def main() -> None:
     df = pd.read_csv("bite_and_brew_dataset.csv")
