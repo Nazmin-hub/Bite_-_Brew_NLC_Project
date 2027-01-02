@@ -11,9 +11,13 @@ This package contains Member 3's NLP retrieval model and Streamlit chatbot inter
 
 ## Setup & Run 
 ```bash
+#Run the command below in project folder
+cd /d "path"
+
 python -m venv .venv
 # Windows: .venv\Scripts\activate
 # macOS/Linux: source .venv/bin/activate
+
 pip install -r requirements.txt
 python test_retriever.py
 streamlit run app.py
